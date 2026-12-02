@@ -1,43 +1,22 @@
-```bash
+<div align="center">
 
-$ start
+![loque18 terminal profile](demo.gif)
 
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│   ██╗      ██████╗  ██████╗ ██╗   ██╗███████╗ ██╗ █████═╗   │
-│   ██║     ██╔═══██╗██╔═══██╗██║   ██║██╔════╝███║██═══██╗   │
-│   ██║     ██║   ██║██║   ██║██║   ██║█████╗  ╚██║╚█████═╝   │
-│   ██║     ██║   ██║██║▄▄ ██║██║   ██║██╔══╝   ██║██═══██║   │
-│   ███████╗╚██████╔╝╚██████╔╝╚██████╔╝███████╗ ██║ █████╔╝   │
-│   ╚══════╝ ╚═════╝  ╚══▀▀═╝  ╚═════╝ ╚══════╝ ╚═╝ ╚════╝    │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+**AI Engineer / Full Stack Developer**
 
-> AI Engineer / Full Stack Developer
+Bootstrapping [D3V3](https://d3v3.io), a company building frontier AI models from Latin America.
 
-$ whoami
+[Portfolio](https://loque18.com) · [D3V3](https://d3v3.io)
 
-Started my career as a game developer back in 2020.
-Later I transitioned into web development,
-then I became deeply interested in Artificial Intelligence.
+</div>
 
-One of the best decisions I made was pursuing a Masters
-degree in Artificial Intelligence.
+---
 
-Currently building D3V3 Platform.
+### Stack
 
-
-$ current_focus
-
-> AI Agents
-> LLM Systems
-> RAG Pipelines
-> Full Stack Development
-> D3V3
-
-$ links
-
-portfolio: https://loque18.com
-d3v3: https://d3v3.io
-
-```
+| | |
+|---|---|
+| **backend** | Node.js · TypeScript · NestJS · PostgreSQL · Python · FastAPI |
+| **frontend** | React · Next.js · TypeScript |
+| **ai** | PyTorch · scikit-learn · Jupyter · Chroma · FAISS |
+| **llm** | LangChain · LangGraph · Ollama |
